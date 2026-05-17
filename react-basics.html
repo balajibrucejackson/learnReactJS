@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>React Basics</title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+    <script src="react-basics.js"></script> <!-- This is our custom JavaScript file where we will write our React code. -->
+    <script src = "https://unpkg.com/supersimpledev@8.6.4/external-library.js"></script> <!-- This is an external library that we will use in our React code. It is not necessary for React, but it can be useful for certain tasks. how to fetcgh a file from external source -->
+    <script src="https://unpkg.com/supersimpledev/react.js"></script> <!-- This is the React library that we will use to build our user interface. It provides the core functionality for creating React components and managing state. We need to include this library in our HTML file in order to use React in our JavaScript code. -->
+    <!-- /* While the react.js library includes the sahred features of the react.js and react-dom.js, 
+     *the react-dom.js library includes the features that are specific to the web platform, 
+     * such as rendering components to the DOM and handling events.
+     * We need to include both libraries in our HTML file in order to use React in our JavaScript code. */ -->
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <!-- This is the Babel library that we will use to transpile our JSX code into regular JavaScript code 
+     that can be understood by the browser. 
+     JSX is a syntax extension for JavaScript that allows us to write HTML-like code in our JavaScript files. 
+     Babel will convert this JSX code into regular JavaScript code that can be executed by the browser. 
+     We need to include this library in our HTML file in order to use JSX in our React code. -->
+    <script type="text/babel">
+        const button = <button>hello, Click me</button>;
+        const paragraph = <p>This is a paragraph.</p>;
+
+        const divCombineMultipleElements = (
+            <div>
+                <button>hello, Click me</button>
+                <p>This is a paragraph. {2+3}</p>
+                {button}  // can be used like this too
+                {paragraph} //can be used like this too
+            </div>
+        );
+
+        /**While the browser will just understand the regular JavaScript code, 
+        * JSX allows us to write HTML-like code in our JavaScript files.*/
+      const container = document.querySelector('.js-container');
+      ReactDOM.createRoot(container).render(divCombineMultipleElements);
+    </script>
+  </body>
+</html>
+
+<!-- in this code:
+ - React = external library that helps us create websites and interfaces easily
+ - Load the react external library.
+ -set up react and use .render()
+ -reviewed basics of html and JS.
+ -JSX = enhanced version of JS.
+ -Created elements directly with JSX
+ -Insert valuse into JSX elements.
+-->
